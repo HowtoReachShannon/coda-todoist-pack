@@ -1,0 +1,8 @@
+node_modules/
+.coda.json
+.coda-pack.json
+.DS_Store
+.claude/
+*.log
+dist/
+build/

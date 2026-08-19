@@ -1,0 +1,21 @@
+{
+  "name": "coda-todoist",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "npx coda build pack.ts",
+    "check": "npx tsc --noEmit",
+    "upload": "npx coda upload pack.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@codahq/packs-sdk": "^1.13.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.37"
+  }
+}
